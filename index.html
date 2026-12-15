@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safiya Ahmed | Assistant Merchandiser</title>
+  <meta name="description" content="Portfolio of Safiya Ahmed, Assistant Merchandiser and Post Graduate in Clothing & Textile, based in Dhaka, Bangladesh.">
+  <meta property="og:title" content="Safiya Ahmed | Assistant Merchandiser">
+  <meta property="og:description" content="From enquiry to shipment: sampling, supplier follow-up, T&A and buyer communication.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23E8213F'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23fff'%3ES%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    /* Apply saved theme + colour before first paint */
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', t || (dark ? 'dark' : 'light'));
+        var c = localStorage.getItem('accent');
+        if (c) document.documentElement.style.setProperty('--accent', c);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="nav-toggler" id="nav-toggler" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="aside">
+    <svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <div class="scrim" id="scrim"></div>
+
+  <!-- ===== Sidebar ===== -->
+  <aside class="aside" id="aside">
+    <button class="logo" type="button" data-goto="home" aria-label="Go to home"><span>S</span>afiya</button>
+
+    <nav class="nav" role="tablist" aria-label="Portfolio sections" aria-orientation="vertical">
+      <button class="nav-link active" role="tab" id="tab-home" data-target="home" aria-controls="home" aria-selected="true">
+        <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home
+      </button>
+      <button class="nav-link" role="tab" id="tab-about" data-target="about" aria-controls="about" aria-selected="false" tabindex="-1">
+        <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About
+      </button>
+      <button class="nav-link" role="tab" id="tab-education" data-target="education" aria-controls="education" aria-selected="false" tabindex="-1">
+        <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Education
+      </button>
+      <button class="nav-link" role="tab" id="tab-experience" data-target="experience" aria-controls="experience" aria-selected="false" tabindex="-1">
+        <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Experience
+      </button>
+      <button class="nav-link" role="tab" id="tab-services" data-target="services" aria-controls="services" aria-selected="false" tabindex="-1">
+        <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>Services
+      </button>
+      <button class="nav-link" role="tab" id="tab-contact" data-target="contact" aria-controls="contact" aria-selected="false" tabindex="-1">
+        <svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>Contact
+      </button>
+    </nav>
+
+    <p class="copyright">&copy; <span id="year">2026</span> Safiya Ahmed</p>
+  </aside>
+
+  <!-- ===== Theme colours + day/night ===== -->
+  <div class="style-switcher" id="style-switcher">
+    <button class="style-gear" id="style-gear" type="button" aria-label="Open theme settings" aria-expanded="false" aria-controls="style-panel">
+      <svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+    </button>
+    <div class="style-panel" id="style-panel">
+      <h4>Theme Colors</h4>
+      <div class="colors" id="colors">
+        <button type="button" class="color" data-color="#E8213F" style="--dot:#E8213F" aria-label="Red"></button>
+        <button type="button" class="color" data-color="#E11D8C" style="--dot:#E11D8C" aria-label="Pink"></button>
+        <button type="button" class="color" data-color="#E0570A" style="--dot:#E0570A" aria-label="Orange"></button>
+        <button type="button" class="color" data-color="#14956B" style="--dot:#14956B" aria-label="Green"></button>
+        <button type="button" class="color" data-color="#1D5FD0" style="--dot:#1D5FD0" aria-label="Blue"></button>
+      </div>
+      <h4>Day / Night</h4>
+      <button class="mode" id="theme-toggle" type="button" role="switch" aria-checked="false">
+        <span class="mode-track"><span class="mode-knob">
+          <svg class="ico i-sun" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3L7 7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7"/></svg>
+          <svg class="ico i-moon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg>
+        </span></span>
+        <span class="mode-label" id="mode-label">Night mode</span>
+      </button>
+    </div>
+  </div>
+
+  <main class="main">
+
+    <!-- ===== HOME ===== -->
+    <section class="section home" id="home" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
+      <div class="home-grid">
+        <div class="home-info">
+          <h3 class="hello">Hello, My Name Is <span class="name">Safiya Ahmed</span></h3>
+          <h3 class="my-prof">I'm a <span class="typing" id="typing">Assistant Merchandiser</span></h3>
+          <p>I am an Assistant Merchandiser at Optimum Sourcing International Ltd., with a Master's degree in Clothing &amp; Textile. I support garment orders from enquiry to shipment: coordinating samples, following up with suppliers, keeping T&amp;A calendars on track and updating buyers on approvals and revisions.</p>
+          <div class="actions">
+            <a class="btn" href="safiya_ahmed_cv.pdf" download>
+              <svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download CV
+            </a>
+            <button class="btn btn-outline" type="button" data-goto="contact">Contact Me</button>
+          </div>
+        </div>
+
+        <div class="home-img">
+          <div class="photo-wrap">
+            <span class="photo-bg" aria-hidden="true"></span>
+            <div class="photo">
+              <span class="initials" aria-hidden="true">SA</span>
+              <img src="my_photo.jpg" alt="Portrait of Safiya Ahmed" onerror="this.style.display='none'">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about" role="tabpanel" aria-labelledby="tab-about" tabindex="-1" hidden>
+      <h2 class="title">About Me</h2>
+
+      <div class="about-top">
+        <div>
+          <h3 class="sub-title">I'm Safiya Ahmed and Assistant Merchandiser</h3>
+          <p class="text">I am looking for a challenging position as an Assistant Merchandiser in a dynamic organization, where I can apply my knowledge of merchandising, product coordination and customer requirements, contribute to the growth of the company, and keep developing my professional skills.</p>
+        </div>
+
+        <ul class="info-list">
+          <li><b>Position :</b> Assistant Merchandiser</li>
+          <li><b>Company :</b> Optimum Sourcing International Ltd.</li>
+          <li><b>Customer :</b> SOCIM</li>
+          <li><b>Qualification :</b> M.Sc. in Clothing and Textile</li>
+          <li><b>E-mail :</b> punno119@gmail.com</li>
+          <li><b>Phone :</b> +880 1924-213545</li>
+          <li><b>City :</b> Dhaka</li>
+          <li><b>Country :</b> Bangladesh</li>
+          <li><b>Languages :</b> Bengali, English</li>
+        </ul>
+      </div>
+
+      <button class="btn" type="button" data-goto="contact">Contact Me</button>
+
+      <h3 class="sub-title block">Technical Skills</h3>
+      <ul class="skills">
+        <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Windows 7, 10 and 11</strong><span>Installation, basic configuration and use</span></div></li>
+        <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Microsoft Office</strong><span>Word, Excel and PowerPoint</span></div></li>
+        <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Internet and email</strong><span>Browsing and email handling</span></div></li>
+        <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><div><strong>File management</strong><span>Data organization and backup</span></div></li>
+        <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Networking</strong><span>Basic networking concepts</span></div></li>
+        <li><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><div><strong>Troubleshooting</strong><span>Basic computer hardware and software issues</span></div></li>
+      </ul>
+
+      <div class="about-cols">
+        <div>
+          <h3 class="sub-title block">What Makes Me Different</h3>
+          <ul class="ticks">
+            <li>Strong interpersonal communication skill</li>
+            <li>Ability to work under pressure and for long hours</li>
+            <li>Well disciplined, punctual, and a fast learner</li>
+            <li>Self-motivated, with a strong drive to achieve target goals</li>
+            <li>Able to interact with people at all levels</li>
+            <li>Able to work well in groups</li>
+            <li>Observant and adaptive to new environments</li>
+            <li>Organized, presentable and enthusiastic</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="sub-title block">Languages</h3>
+          <div class="lang-card">
+            <h4>Bengali</h4>
+            <p><span>Reading</span><b>Good</b></p>
+            <p><span>Writing</span><b>Good</b></p>
+            <p><span>Speaking</span><b>Good</b></p>
+          </div>
+          <div class="lang-card">
+            <h4>English</h4>
+            <p><span>Reading</span><b>Good</b></p>
+            <p><span>Writing</span><b>Good</b></p>
+            <p><span>Speaking</span><b>Good</b></p>
+          </div>
+
+          <h3 class="sub-title block">Core Values</h3>
+          <ul class="chips">
+            <li>Initiative</li><li>Hard working</li><li>Leadership</li><li>Uniqueness</li>
+            <li>Creativity</li><li>Honesty</li><li>Teamwork</li><li>Communication skill</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education" role="tabpanel" aria-labelledby="tab-education" tabindex="-1" hidden>
+      <h2 class="title">Education</h2>
+
+      <div class="timeline">
+        <article class="t-item">
+          <span class="t-date">2020 - 2021</span>
+          <h4>M.Sc. in Clothing and Textile</h4>
+          <p class="t-org">Govt. College of Applied Human Science</p>
+          <p class="t-text">Completed my Master's degree with a CGPA of 3.70.</p>
+        </article>
+        <article class="t-item">
+          <span class="t-date">2016 - 2017</span>
+          <h4>B.Sc. in Clothing and Textile</h4>
+          <p class="t-org">Govt. College of Applied Human Science</p>
+          <p class="t-text">Completed my Bachelor's degree with a CGPA of 3.39.</p>
+        </article>
+        <article class="t-item">
+          <span class="t-date">2016</span>
+          <h4>Higher Secondary Certificate (H.S.C.), Science</h4>
+          <p class="t-org">Agrani School and College</p>
+          <p class="t-text">Passed with a GPA of 4.50.</p>
+        </article>
+        <article class="t-item">
+          <span class="t-date">2014</span>
+          <h4>Secondary School Certificate (S.S.C.), Science</h4>
+          <p class="t-org">Tengorpara High School, Sherpur</p>
+          <p class="t-text">Passed with a GPA of 4.69.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section" id="experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="-1" hidden>
+      <h2 class="title">Experience</h2>
+
+      <div class="timeline">
+        <article class="t-item">
+          <span class="t-date">July 2024 - Present</span>
+          <h4>Assistant Merchandiser</h4>
+          <p class="t-org">Optimum Sourcing International Ltd. &nbsp;|&nbsp; Customer: SOCIM</p>
+          <ul class="t-list">
+            <li>Assist the senior merchandiser in end-to-end order execution, from enquiry to shipment.</li>
+            <li>Coordinate sampling stages: proto, fit, size set, PP and shipment samples.</li>
+            <li>Communicate with buyers on approvals, revisions and order updates.</li>
+            <li>Support the QA team and ensure compliance with buyer quality standards.</li>
+          </ul>
+          <p class="t-more"><button type="button" class="link" data-goto="services">See everything I do</button></p>
+        </article>
+
+        <article class="t-item">
+          <span class="t-date">1 Oct 2022 - 30 Dec 2022</span>
+          <h4>Intern, Garments Manufacturing Process (Woven Bottom)</h4>
+          <p class="t-org">MBM Garments Ltd.</p>
+          <p class="t-text">Worked across the factory floor and offices to learn how a garment order is made:</p>
+          <ul class="chips">
+            <li>Merchandising</li>
+            <li>Planning &amp; IE</li>
+            <li>Cutting, Sewing, Washing &amp; Finishing</li>
+            <li>CAD &amp; Sampling</li>
+            <li>Quality Assurance</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section" id="services" role="tabpanel" aria-labelledby="tab-services" tabindex="-1" hidden>
+      <h2 class="title">Services</h2>
+
+      <div class="services">
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg></span>
+          <h4>Order Execution Support</h4>
+          <p>I assist the senior merchandiser in end-to-end order execution, from enquiry to shipment.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></span>
+          <h4>Sampling Coordination</h4>
+          <p>I coordinate every sampling stage: proto, fit, size set, PP and shipment samples.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+          <h4>Supplier Follow-up</h4>
+          <p>I follow up with suppliers on fabric, trims and production status so nothing is delayed.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          <h4>T&amp;A Calendar Management</h4>
+          <p>I maintain and update T&amp;A calendars to meet delivery deadlines.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+          <h4>Order Sheets, BOMs and Costing</h4>
+          <p>I prepare order sheets, BOMs, costing support data and clear status reports.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+          <h4>Buyer Communication</h4>
+          <p>I keep buyers informed about approvals, revisions and order updates.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+          <h4>Inspection Support</h4>
+          <p>I support the QA team during inline and final inspections.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+          <h4>Shipment Tracking</h4>
+          <p>I track packing details, shipment schedules and dispatch documents.</p>
+        </article>
+        <article class="service">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+          <h4>Quality Compliance</h4>
+          <p>I make sure every order meets buyer quality standards and specifications.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact" role="tabpanel" aria-labelledby="tab-contact" tabindex="-1" hidden>
+      <h2 class="title">Contact Me</h2>
+
+      <h3 class="sub-title">Have You Any Questions?</h3>
+      <p class="text lead">I'm at your service. I'm very responsive to messages.</p>
+
+      <div class="contact-info">
+        <div class="c-box">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <h4>Call Me On</h4>
+          <a href="tel:+8801924213545">+880 1924-213545</a>
+        </div>
+        <div class="c-box">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <h4>Location</h4>
+          <p>Dhaka, Bangladesh</p>
+        </div>
+        <div class="c-box">
+          <span class="s-icon"><svg class="ico" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+          <h4>E-mail</h4>
+          <a href="mailto:punno119@gmail.com">punno119@gmail.com</a>
+        </div>
+      </div>
+
+      <h3 class="sub-title block">Send Me An Email</h3>
+      <form class="form" id="contact-form">
+        <div class="row">
+          <label class="field"><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>Your email</span><input type="email" name="email" autocomplete="email" required></label>
+        </div>
+        <label class="field"><span>Subject</span><input type="text" name="subject" required></label>
+        <label class="field"><span>Message</span><textarea name="message" rows="6" required></textarea></label>
+        <button class="btn" type="submit">Send Message</button>
+        <p class="note">This opens your email app with the message ready to send. References are available on request.</p>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
